@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Discover the Planets</title>
+    <style>
+        body{
+            margin: 0;
+            background-color: rgb(211, 201, 226);
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .planet-gallery{
+            display:flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+            gap:20px;
+        }
+        .planet-cards{
+            width:250px;
+            background-color:white;
+            border:2px solid black;
+            border-radius: 10px;
+            box-shadow: 15px 10px 25px  ;
+        }
+        .planet-img{
+            width:100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .Planet-info{
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <h1 style=" text-align: center;">Discover the Planets </h1>
+    </div>
+    <div class="planet-gallery">
+        <div class="planet-cards">
+            <img class="planet-img"src="data:image/jpeg;base64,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">
+            <div class="Planet-info">
+                <h1 style="text-align: center;"> Mercury </h1>
+                <p> Mercury, as a planet, is the closest to the Sun and the smallest in our solar system.  </p>
+            </div>
+        </div>
+        
+            <div class="planet-cards">
+            <img class="planet-img"src="https://s7d1.scene7.com/is/image/CENODS/09911-feature3-venus?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp">
+            <div class="Planet-info">
+            <h1 style="text-align: center;"> Venus</h1>
+            <p> Venus, the second planet from the Sun, is a fascinating world often called Earth's twin due to its similar size and mass.</p>
+            </div>
+        </div>
+
+            <div class="planet-cards">
+                <img class="planet-img" src="https://i.etsystatic.com/9674889/r/il/c425b8/650861778/il_570xN.650861778_qnm1.jpg">
+            <div class="Planet-info">
+                <h1 style="text-align: center;"> Earth</h1>
+                <p> Earth is the third planet from the Sun and the only astronomical object known to harbor life. This is enabled by Earth being an ocean world.</p>
+            </div>
+        </div>
+            <div class="planet-cards"> 
+                <img class="planet-img" src="https://cdn.britannica.com/64/73464-050-56C80D3A/view-composite-images-Mars-spacecraft-Global-Surveyor-April-1999.jpg?w=200&h=200&c=crop">
+            <div class="Planet-info">
+                <h1> Mars </h1>
+                <p>Mars, the fourth planet from the sun, is often called the "Red Planet" due to its rusty red appearance</p>
+            </div>    
+         </div>
+            <div class="planet-cards">
+                <img class="planet-img" src="https://c02.purpledshub.com/uploads/sites/48/2019/12/11-Jupiter-21ec47b-e1610100802903.jpg?w=1029&webp=1">
+                <div class="Planet-info">
+                    <h1> Jupiter </h1>
+                    <p>Jupiter is the fifth planet from the Sun and the largest in our solar system. It's a gas giant.</p>
+                </div>
+            </div>
+            <div class="planet-cards">
+                <img class="planet-img" src="https://starwalk.space/gallery/images/saturn-planet-guide/1920x1080.jpg">
+                <div class="Planet-info">
+                    <h1> Saturn </h1>
+                    <p> Saturn is the sixth planet from the Sun and the second-largest in our solar system. It is also a gas giant.</p>
+                </div>
+            </div>
+            <div class="planet-cards">
+                <img class="planet-img" src="https://www.astronomytrek.com/wp-content/uploads/2024/03/6063396-678x381.jpg">
+                <div class="Planet-info">
+                    <h1> Uranus</h1>
+                    <p> Uranus is the seventh planet from the Sun and the third-largest planet in our solar system. It's known as an &quot;ice giant&quot;.</p>
+                </div>
+            </div>
+            <div class="planet-cards">
+                <img class="planet-img" src="https://e0.pxfuel.com/wallpapers/175/225/desktop-wallpaper-neptune-is-part-of-the-new-planet-themed-ios-9-thumbnail.jpg">
+                <div class="Planet-info">
+                    <h1> Neptune </h1>
+                    <p> Neptune is the eighth and farthest known planet from the Sun in our solar system. It is also an ice giant.</p>
+                </div>
+            </div>
+    </div>
+</body>
+</html>
